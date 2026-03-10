@@ -1,0 +1,86 @@
+/* ===== CSS Tema Idul Fitri (Hijau & Emas Lembut) ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0fdf4; /* Hijau sangat lembut */
+    color: #14532d;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #166534; /* Hijau tua */
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #86efac; /* Hijau pastel */
+    background: white;
+}
+
+input[type="submit"], button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #16a34a; /* Hijau utama */
+    color: #fefce8;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover, button:hover {
+    background: #15803d;
+}
+
+/* Tombol Refresh di Tengah */
+a[href="index.php"] {
+    display: block;
+    width: fit-content;
+    margin: 10px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+th {
+    background: #16a34a;
+    color: #f5f4f1; /* Emas lembut */
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #dcfce7;
+}
+
+tr:hover {
+    background: #ecfdf5;
+}
+
+a {
+    text-decoration: none;
+    color: #fefce8;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: #16a34a;
+    font-weight: bold;
+}
+
+a:hover {
+    background: #15803d;
+}
